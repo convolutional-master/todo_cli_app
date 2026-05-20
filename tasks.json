@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "task": "Task 1: Brush Teeth",
+    "done": false
+  },
+  {
+    "id": "438d3f7f-3be6-41d1-9e95-be3c8501de13",
+    "task": "Eat Breakfast",
+    "done": false
+  }
+]
